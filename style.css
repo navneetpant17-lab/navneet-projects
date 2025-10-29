@@ -1,0 +1,225 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8fafc; /* Light background */
+  color: #1e293b;            /* Text color */
+  line-height: 1.6;
+}
+
+/* Header styling */
+header {
+  background-color: #2563eb; /* Blue theme */
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 2.4em;
+  margin-bottom: 10px;
+}
+
+/* Navigation bar */
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #1e40af;
+}
+
+/* Main area */
+main {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/* Section headings */
+section h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #0f172a;
+  border-bottom: 3px solid #2563eb;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Welcome section */
+#welcome {
+  background-color: #e0f2fe;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(37, 99, 235, 0.1);
+}
+
+#welcome p {
+  text-align: center;
+  font-size: 1em;
+  color: #1e293b;
+}
+
+/* About section */
+#about {
+  background-color: #ffffff;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+#about p {
+  text-align: center;
+}
+
+/* Projects section */
+#projects {
+  background-color: #f1f5f9;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+#projects ul {
+  list-style-type: square;
+  margin-left: 40px;
+  color: #0f172a;
+}
+
+#projects li {
+  margin-bottom: 10px;
+}
+
+/* Skills section */
+#skills {
+  background-color: #ffffff;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #2563eb;
+  color: white;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Contact section */
+#contact {
+  background-color: #f1f5f9;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+label {
+  font-weight: 500;
+  color: #0f172a;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 1em;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.4);
+}
+
+/* Button styling */
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+/* Footer (optional) */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #475569;
+  font-size: 0.9em;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  nav ul li {
+    display: block;
+    margin: 8px 0;
+  }
+
+  main {
+    width: 95%;
+  }
+
+  table th, table td {
+    font-size: 0.9em;
+  }
+}
